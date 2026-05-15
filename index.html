@@ -3,272 +3,157 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>WealthRise Hub | Make Money Online 2026</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<title>Quick Reward Survey</title>
 
 <style>
-
 *{
 margin:0;
 padding:0;
 box-sizing:border-box;
-scroll-behavior:smooth;
+font-family:Arial,sans-serif;
 }
 
 body{
-font-family:'Poppins',sans-serif;
-background:#07111f;
+background:#0f172a;
 color:#fff;
-overflow-x:hidden;
-}
-
-a{
-text-decoration:none;
-color:inherit;
-}
-
-header{
-position:fixed;
-top:0;
-left:0;
-width:100%;
-padding:18px 8%;
 display:flex;
-justify-content:space-between;
-align-items:center;
-background:rgba(0,0,0,0.45);
-backdrop-filter:blur(12px);
-z-index:1000;
-border-bottom:1px solid rgba(255,255,255,0.08);
-}
-
-.logo{
-font-size:30px;
-font-weight:700;
-background:linear-gradient(90deg,#00c6ff,#ffd700);
--webkit-background-clip:text;
--webkit-text-fill-color:transparent;
-}
-
-nav{
-display:flex;
-gap:30px;
-}
-
-nav a{
-font-size:15px;
-font-weight:500;
-transition:0.3s;
-}
-
-nav a:hover{
-color:#00c6ff;
-}
-
-.hero{
-min-height:100vh;
-display:flex;
-align-items:center;
 justify-content:center;
-padding:130px 8% 80px;
-text-align:center;
-background:
-linear-gradient(rgba(3,10,20,0.88),rgba(3,10,20,0.92)),
-url('https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1600&auto=format&fit=crop');
-background-size:cover;
-background-position:center;
+align-items:center;
+min-height:100vh;
+padding:20px;
 }
 
-.hero-content{
-max-width:850px;
+.card{
+background:#111827;
+max-width:420px;
+width:100%;
+padding:30px 25px;
+border-radius:18px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
 }
 
 .badge{
 display:inline-block;
-padding:10px 18px;
-border-radius:40px;
-background:rgba(0,198,255,0.12);
-border:1px solid rgba(0,198,255,0.3);
-color:#7fe7ff;
-font-size:14px;
-margin-bottom:25px;
-}
-
-.hero h1{
-font-size:68px;
-line-height:1.1;
-margin-bottom:25px;
-}
-
-.hero h1 span{
-background:linear-gradient(90deg,#00c6ff,#ffd700);
--webkit-background-clip:text;
--webkit-text-fill-color:transparent;
-}
-
-.hero p{
-font-size:18px;
-line-height:1.8;
-color:#cfd9e6;
-margin-bottom:40px;
-}
-
-.buttons{
-display:flex;
-justify-content:center;
-gap:18px;
-flex-wrap:wrap;
-}
-
-.btn{
-padding:16px 35px;
-border-radius:14px;
-font-size:16px;
-font-weight:600;
-transition:0.3s;
-}
-
-.btn-primary{
-background:linear-gradient(90deg,#00c6ff,#0072ff);
-}
-
-.btn-primary:hover{
-transform:translateY(-5px);
-box-shadow:0 10px 30px rgba(0,198,255,0.35);
-}
-
-.btn-secondary{
-border:1px solid rgba(255,255,255,0.15);
-background:rgba(255,255,255,0.05);
-}
-
-.btn-secondary:hover{
-background:rgba(255,255,255,0.08);
-}
-
-.stats{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:25px;
-padding:90px 8%;
-background:#0d1728;
-}
-
-.stat-card{
-background:#111d31;
-padding:40px;
-border-radius:24px;
-text-align:center;
-border:1px solid rgba(255,255,255,0.05);
-transition:0.3s;
-}
-
-.stat-card:hover{
-transform:translateY(-8px);
-}
-
-.stat-card h2{
-font-size:42px;
-color:#00c6ff;
-margin-bottom:10px;
-}
-
-.section{
-padding:100px 8%;
-}
-
-.section-title{
-text-align:center;
-margin-bottom:60px;
-}
-
-.section-title h2{
-font-size:44px;
-margin-bottom:15px;
-}
-
-.section-title p{
-max-width:700px;
-margin:auto;
-line-height:1.8;
-color:#b7c3d0;
-}
-
-.categories{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-gap:25px;
-}
-
-.category-card{
-background:#101b2d;
-padding:35px;
-border-radius:24px;
-border:1px solid rgba(255,255,255,0.05);
-transition:0.3s;
-}
-
-.category-card:hover{
-transform:translateY(-8px);
-border-color:#00c6ff;
-}
-
-.category-card h3{
-font-size:24px;
+background:#16a34a;
+padding:8px 15px;
+border-radius:50px;
+font-size:13px;
+font-weight:bold;
 margin-bottom:18px;
 }
 
-.category-card ul{
-list-style:none;
-display:flex;
-flex-direction:column;
-gap:12px;
-color:#c9d3df;
+h1{
+font-size:30px;
+line-height:1.2;
+margin-bottom:15px;
 }
 
-.articles{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
-gap:28px;
+p{
+font-size:15px;
+color:#cbd5e1;
+line-height:1.6;
+margin-bottom:22px;
 }
 
-.article-card{
-background:#101b2d;
-border-radius:24px;
-overflow:hidden;
-border:1px solid rgba(255,255,255,0.05);
+.reward{
+font-size:38px;
+font-weight:bold;
+color:#22c55e;
+margin-bottom:20px;
+}
+
+.btn{
+display:block;
+width:100%;
+padding:16px;
+background:#22c55e;
+color:#000;
+text-decoration:none;
+font-size:17px;
+font-weight:bold;
+border-radius:12px;
 transition:0.3s;
 }
 
-.article-card:hover{
-transform:translateY(-8px);
+.btn:hover{
+transform:scale(1.03);
 }
 
-.article-card img{
-width:100%;
-height:220px;
-object-fit:cover;
+.live{
+margin-top:18px;
+font-size:14px;
+color:#94a3b8;
 }
 
-.article-content{
-padding:28px;
+.dot{
+height:10px;
+width:10px;
+background:#22c55e;
+border-radius:50%;
+display:inline-block;
+margin-right:6px;
+animation:pulse 1s infinite;
 }
 
-.article-content span{
-color:#00c6ff;
-font-size:13px;
+@keyframes pulse{
+0%{opacity:1;}
+50%{opacity:0.3;}
+100%{opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="badge">
+Limited Survey Slots Available
+</div>
+
+<h1>
+Answer Simple Questions & Get Rewarded
+</h1>
+
+<p>
+Complete a quick survey from your phone and receive rewards directly to your account in minutes.
+</p>
+
+<div class="reward">
+Up To $5 Reward
+</div>
+
+<a href="YOUR_SURVEY_LINK" class="btn">
+Start Survey
+</a>
+
+<div class="live">
+<span class="dot"></span>
+<span id="count">214</span> people are completing this now
+</div>
+
+</div>
+
+<script>
+let count = 214;
+
+setInterval(()=>{
+let random = Math.floor(Math.random()*4);
+
+if(Math.random()>0.5){
+count += random;
+}else{
+count -= random;
 }
 
-.article-content h3{
-font-size:24px;
-margin:14px 0;
-line-height:1.4;
+if(count < 180){
+count = 180;
 }
 
-.article-content p{
-line-height:1.8;
-color:#c7d0dc;
-margin-bottom:20px;
-}
+document.getElementById("count").innerText = count;
+},2000);
+</script>
+
+</body>
+</html>
