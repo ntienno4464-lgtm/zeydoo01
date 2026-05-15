@@ -1,5 +1,159 @@
-!doctype
-<index.html>
-<header>
-THIS IS MY FIRST WEBSITE STAY TUNED
-</HTML>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quick Reward Survey</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#0f172a;
+color:#fff;
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+padding:20px;
+}
+
+.card{
+background:#111827;
+max-width:420px;
+width:100%;
+padding:30px 25px;
+border-radius:18px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+.badge{
+display:inline-block;
+background:#16a34a;
+padding:8px 15px;
+border-radius:50px;
+font-size:13px;
+font-weight:bold;
+margin-bottom:18px;
+}
+
+h1{
+font-size:30px;
+line-height:1.2;
+margin-bottom:15px;
+}
+
+p{
+font-size:15px;
+color:#cbd5e1;
+line-height:1.6;
+margin-bottom:22px;
+}
+
+.reward{
+font-size:38px;
+font-weight:bold;
+color:#22c55e;
+margin-bottom:20px;
+}
+
+.btn{
+display:block;
+width:100%;
+padding:16px;
+background:#22c55e;
+color:#000;
+text-decoration:none;
+font-size:17px;
+font-weight:bold;
+border-radius:12px;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.03);
+}
+
+.live{
+margin-top:18px;
+font-size:14px;
+color:#94a3b8;
+}
+
+.dot{
+height:10px;
+width:10px;
+background:#22c55e;
+border-radius:50%;
+display:inline-block;
+margin-right:6px;
+animation:pulse 1s infinite;
+}
+
+@keyframes pulse{
+0%{opacity:1;}
+50%{opacity:0.3;}
+100%{opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="badge">
+Limited Survey Slots Available
+</div>
+
+<h1>
+Answer Simple Questions & Get Rewarded
+</h1>
+
+<p>
+Complete a quick survey from your phone and receive rewards directly to your account in minutes.
+</p>
+
+<div class="reward">
+Up To $5 Reward
+</div>
+
+<a href="YOUR_SURVEY_LINK" class="btn">
+Start Survey
+</a>
+
+<div class="live">
+<span class="dot"></span>
+<span id="count">214</span> people are completing this now
+</div>
+
+</div>
+
+<script>
+let count = 214;
+
+setInterval(()=>{
+let random = Math.floor(Math.random()*4);
+
+if(Math.random()>0.5){
+count += random;
+}else{
+count -= random;
+}
+
+if(count < 180){
+count = 180;
+}
+
+document.getElementById("count").innerText = count;
+},2000);
+</script>
+
+</body>
+</html>
